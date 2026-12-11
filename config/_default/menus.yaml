@@ -1,0 +1,26 @@
+# Navigation Links
+#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
+#     desired widget in your `content/home/` folder.
+#   The weight parameter defines the order that the links will appear in.
+
+main:
+  - name: Bio
+    identifier: abbdf826
+    url: /
+    weight: 10
+  - name: Papers
+    identifier: 00a40b1f
+    url: /#papers
+    weight: 20
+  - name: Talks
+    identifier: 3bb0f600
+    url: /#talks
+    weight: 30
+  - name: Experience
+    identifier: 9c4b0ccc
+    url: experience/
+    weight: 40
+  - name: Projects
+    identifier: 32aeb410
+    url: projects/
+    weight: 50

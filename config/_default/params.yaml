@@ -1,0 +1,53 @@
+hugoblox:
+  schema: "2.0"
+  identity:
+    name: Mario Ménguez
+    type: person
+    tagline: Mario Ménguez
+    description: My name is Mario, and I am a PhD student (on an FPU fellowship) in the Department of Logic, History, and Philosophy of Science at the UNED.
+  theme:
+    mode: system
+    pack: minimal
+    colors:
+      primary: indigo
+      secondary: "indigo"
+      neutral: ""
+    colors_light:
+      secondary: indigo
+      primary: indigo
+  typography:
+    font: sans
+    size: md
+    pack: modern
+  layout:
+    radius: md
+    spacing: comfortable
+    avatar_shape: circle
+  header:
+    enable: true
+    style: navbar-simple
+    sticky: true
+    align: center
+    search: false
+    theme_toggle: true
+    cta:
+      enable: true
+    language_switcher: true
+  footer:
+    style: minimal
+    language_switcher: true
+  copyright:
+    notice: © {year} {name}
+  content:
+    math:
+      enable: false
+    toc:
+      enable: true
+    reading_time:
+      enable: true
+    citations:
+      style: chicago
+  search:
+    enable: true
+  seo:
+    title: M. Ménguez
