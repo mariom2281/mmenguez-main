@@ -13,3 +13,36 @@
   background: url("/images/metis-logo.png") center / contain no-repeat;
   transform: translateX(0.125rem);
 }
+
+.resume-biography .flex.flex-wrap.justify-center.gap-4:has(> a[href^="mailto:"]) {
+  display: grid;
+  grid-template-columns: repeat(3, 3rem);
+  justify-content: center;
+  gap: 1rem;
+}
+
+.resume-biography .flex.flex-wrap.justify-center.gap-4:has(> a[href^="mailto:"]) > a[href^="mailto:"] {
+  grid-column: 1 / -1;
+  display: flex;
+  width: auto;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transform: none;
+}
+
+.resume-biography .flex.flex-wrap.justify-center.gap-4:has(> a[href^="mailto:"]) > a[href^="mailto:"]::after {
+  content: "CONTACT";
+}
