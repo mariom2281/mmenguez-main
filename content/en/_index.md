@@ -16,9 +16,9 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: ''
+        about: 'Hi! :)'
         education: ''
-        interests: ''
+        interests: '**Areas of specialization** and *interests*'
     design:
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:

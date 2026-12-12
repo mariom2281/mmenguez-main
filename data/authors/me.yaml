@@ -9,7 +9,7 @@ name:
   pronunciation: ""
   pronouns: "he/him"
 role: "Predoctoral Researcher"
-bio: "Hi! My name is Mario, and I am a PhD student (on an [FPU fellowship](https://www.aei.gob.es/ayudas-fpu-2026)) in the [Department of Logic, History, and Philosophy of Science](https://www.uned.es/universidad/facultades/departamentos/logica-historia-y-f-de-la-ciencia.html) at the UNED (Universidad Nacional de Educación a Distancia). I'm member of METIS Research Group, in which I am working in HINORM Project (Sophie Keeling and Javier González de Prado Co-IPs). \n\n In 2025, I also worked as a research assistant in the same department through a [Collaboration Fellowship](https://www.educacionfpydeportes.gob.es/en/servicios-al-ciudadano/catalogo/general/99/998142/ficha/998142-2025.html#dg1) from the Spanish Ministry, under the supervision of [Javier González de Prado Salas](https://jgonzalezdeprado.weebly.com/). In late 2026, I spent a brief period at the CSIC [Institute of Philosophy](https://ifs.csic.es/es), under the supervision of [Samuele Chilovi](https://www.cchs.csic.es/es/personal/samuele-chilovi). My areas of specialisation are analytic epistemology, social epistemology, epistemic normativity, and the ethics of care; most of my research focuses on these fields. I'm also interested in the social philosophy of language, the sociology of science (and the social studies of science), relational approaches in philosophy, and certain issues related to the problem of other minds. To be honest, I find hardly anything uninteresting!"
+bio: "My name is Mario, and I am a PhD student (on an [FPU fellowship](https://www.aei.gob.es/ayudas-fpu-2026)) in the [Department of Logic, History, and Philosophy of Science](https://www.uned.es/universidad/facultades/departamentos/logica-historia-y-f-de-la-ciencia.html) at the UNED (Universidad Nacional de Educación a Distancia). I'm member of METIS Research Group, in which I am working in HINORM Project (Sophie Keeling and Javier González de Prado Co-IPs). \n\n In 2025, I also worked as a research assistant in the same department through a [Collaboration Fellowship](https://www.educacionfpydeportes.gob.es/en/servicios-al-ciudadano/catalogo/general/99/998142/ficha/998142-2025.html#dg1) from the Spanish Ministry, under the supervision of [Javier González de Prado Salas](https://jgonzalezdeprado.weebly.com/). In late 2026, I spent a brief period at the CSIC [Institute of Philosophy](https://ifs.csic.es/es), under the supervision of [Samuele Chilovi](https://www.cchs.csic.es/es/personal/samuele-chilovi). My areas of specialisation are analytic epistemology, social epistemology, epistemic normativity, and the ethics of care; most of my research focuses on these fields. I'm also interested in the social philosophy of language, the sociology of science (and the social studies of science), relational approaches in philosophy, and certain issues related to the problem of other minds. To be honest, I find hardly anything uninteresting!"
 affiliations:
   - name: "UNED-METIS"
     url: "https://blogs.uned.es/metis/"
@@ -44,6 +44,9 @@ interests:
   - "Epistemic Injustice"
   - "Feminist Philosophy of Science"
   - "Language and Society"
+  - "Other Minds"
+  - "Relational Approaches in Philosophy"
+  - "Sociology of Science"
 education:
   - degree: "BS in Philosophy"
     institution: "Universidad Autónoma de Madrid"
