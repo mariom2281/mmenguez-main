@@ -37,7 +37,7 @@ hugoblox:
     style: minimal
     language_switcher: true
   copyright:
-    notice: © {year} {name}
+    notice: "© {year} {name} · [Icono de CV: Flaticon](https://www.flaticon.com/free-icons/curriculum-vitae)"
   content:
     math:
       enable: false
