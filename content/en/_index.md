@@ -18,7 +18,7 @@ sections:
       headings:
         about: 'Hi! :)'
         education: ''
-        interests: '**Areas of specialization** and *interests*'
+        interests: '**Areas of specialization** and **interests**'
     design:
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:

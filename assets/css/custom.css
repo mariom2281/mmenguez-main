@@ -61,19 +61,19 @@ html {
   margin-block-start: 0.35rem !important;
 }
 
-.resume-biography .space-y-3 + p.text-lg {
-  margin-block-start: 0.75rem !important;
+.resume-biography .space-y-3 > p.text-lg:last-of-type {
+  margin-block-start: 1.5rem !important;
 }
 
 .resume-biography a[href="https://blogs.uned.es/metis/"]::after {
   margin-top: 0.0625rem;
 }
 
-.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong {
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong:first-of-type {
   color: #4f46e5;
 }
 
-.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 em {
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong:last-of-type {
   color: #0f766e;
 }
 
@@ -89,11 +89,11 @@ html {
   border-color: #99f6e4;
 }
 
-.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong {
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong:first-of-type {
   color: #a5b4fc;
 }
 
-.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 em {
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong:last-of-type {
   color: #5eead4;
 }
 
