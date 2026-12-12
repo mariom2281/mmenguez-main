@@ -62,7 +62,7 @@ html {
 }
 
 .resume-biography .space-y-3 > p.text-lg:has(> a[href="https://blogs.uned.es/metis/"]) {
-  margin-block-start: 1.25rem !important;
+  margin-block-start: 1.75rem !important;
 }
 
 .resume-biography a[href="https://blogs.uned.es/metis/"]::after {
