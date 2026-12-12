@@ -46,3 +46,66 @@
 .resume-biography .flex.flex-wrap.justify-center.gap-4:has(> a[href^="mailto:"]) > a[href^="mailto:"]::after {
   content: "CONTACT";
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.resume-biography .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  margin-block-start: 0.35rem !important;
+}
+
+.resume-biography .space-y-3 + p.text-lg {
+  margin-block-start: 0.75rem !important;
+}
+
+.resume-biography a[href="https://blogs.uned.es/metis/"]::after {
+  margin-top: 0.0625rem;
+}
+
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong {
+  color: #4f46e5;
+}
+
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 em {
+  color: #0f766e;
+}
+
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) > .flex.flex-wrap.gap-3 > span:nth-child(-n + 6) {
+  color: #4338ca;
+  background-color: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) > .flex.flex-wrap.gap-3 > span:nth-child(n + 7):nth-child(-n + 11) {
+  color: #0f766e;
+  background-color: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 strong {
+  color: #a5b4fc;
+}
+
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) h3 em {
+  color: #5eead4;
+}
+
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) > .flex.flex-wrap.gap-3 > span:nth-child(-n + 6) {
+  color: #c7d2fe;
+  background-color: #312e81;
+  border-color: #4f46e5;
+}
+
+.dark .resume-biography div:has(> .flex.items-center.gap-4.mb-8 h3 strong) > .flex.flex-wrap.gap-3 > span:nth-child(n + 7):nth-child(-n + 11) {
+  color: #99f6e4;
+  background-color: #134e4a;
+  border-color: #0f766e;
+}
+
