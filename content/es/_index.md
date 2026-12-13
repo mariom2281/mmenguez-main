@@ -11,6 +11,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: ''
+      education_summary: "En 2025, también trabajé como asistente de investigación en el mismo departamento mediante una Beca de Colaboración del Ministerio, bajo la supervisión de Javier González de Prado Salas. A finales de 2026, realicé una breve estancia en el Instituto de Filosofía del CSIC, bajo la supervisión de Samuele Chilovi."
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Descarga mi CV

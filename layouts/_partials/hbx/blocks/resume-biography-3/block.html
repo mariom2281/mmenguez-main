@@ -474,7 +474,7 @@
             {{ end }}
             {{ end }}
           </div>
-          {{ with index $profile "education_summary" }}
+          {{ with index $content "education_summary" }}
           <p class="mt-8 text-center text-base leading-relaxed text-gray-700 dark:text-gray-300">{{ . | markdownify }}</p>
           {{ end }}
         </div>

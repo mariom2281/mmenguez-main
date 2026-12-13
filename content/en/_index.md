@@ -11,6 +11,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: ''
+      education_summary: "In 2025, I also worked as a research assistant in the same department through a Collaboration Fellowship from the Spanish Ministry, under the supervision of Javier González de Prado Salas. In late 2026, I spent a brief period at the CSIC Institute of Philosophy, under the supervision of Samuele Chilovi."
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
