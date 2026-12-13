@@ -427,7 +427,7 @@
             {{ end }}
             <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white tracking-tight">{{ $education_heading | markdownify }}</h3>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-4">
             {{ range $education }}
             {{ if reflect.IsMap . }}
             {{ $degree := "" }}
@@ -450,10 +450,12 @@
             {{ with index . "institution" }}{{ $institution = strings.TrimSpace (printf "%v" .) }}{{ end }}
             {{ $summary := "" }}
             {{ with index . "summary" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}
+            {{ $supervisor := "" }}
+            {{ with index . "supervisor" }}{{ $supervisor = strings.TrimSpace (printf "%v" .) }}{{ end }}
             {{ $icon := "" }}
             {{ $icon_raw := index . "icon" }}
             {{ if eq (printf "%T" $icon_raw) "string" }}{{ $icon = $icon_raw }}{{ end }}
-            <div class="group h-full flex flex-col items-center text-center bg-gradient-to-br from-white/90 to-primary-50/30 dark:from-gray-800/90 dark:to-primary-900/20 rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-transparent hover:border-primary-200 dark:hover:border-primary-800 backdrop-blur-md">
+            <div class="group h-full flex flex-col items-center text-center bg-gradient-to-br from-white/90 to-primary-50/30 dark:from-gray-800/90 dark:to-primary-900/20 rounded-xl p-6 xl:p-4 shadow-md hover:shadow-xl transition-all duration-300 border border-transparent hover:border-primary-200 dark:hover:border-primary-800 backdrop-blur-md">
               <div class="flex-shrink-0 w-12 h-12 mb-4 bg-white dark:bg-gray-800 ring-1 ring-gray-200 dark:ring-gray-700 rounded-full flex items-center justify-center shadow-md">
                 {{ if $icon }}
                   {{ partial "functions/get_icon" (dict "name" $icon "attributes" "class='w-6 h-6 text-primary-600 dark:text-primary-400'") }}
@@ -462,15 +464,19 @@
                 {{ end }}
               </div>
               <div class="w-full flex-grow">
-                {{ if $degree }}<p class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">{{ $degree }}</p>{{ end }}
+                {{ if $degree }}<p class="text-xl xl:text-base 2xl:text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">{{ $degree }}</p>{{ end }}
                 {{ if $year }}<p class="text-gray-500 dark:text-gray-400 text-sm mt-2">{{ $year }}</p>{{ end }}
                 {{ if $institution }}<p class="text-gray-700 dark:text-gray-300 text-base mt-2">{{ $institution }}</p>{{ end }}
+                {{ if $supervisor }}<p class="text-gray-700 dark:text-gray-300 text-sm mt-3"><span class="font-semibold">{{ if eq site.Language.Lang "es" }}Supervisión de{{ else }}Supervised by{{ end }}:</span> {{ $supervisor | markdownify }}</p>{{ end }}
                 {{ if $summary }}<div class="mt-4 text-sm leading-relaxed text-gray-700 dark:text-gray-300">{{ $summary | markdownify }}</div>{{ end }}
               </div>
             </div>
             {{ end }}
             {{ end }}
           </div>
+          {{ with $profile.education_summary }}
+          <p class="mt-8 text-center text-base leading-relaxed text-gray-700 dark:text-gray-300">{{ . | markdownify }}</p>
+          {{ end }}
         </div>
         {{ end }}
 
