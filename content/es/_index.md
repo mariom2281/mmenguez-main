@@ -11,14 +11,12 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: ''
-      education_summary: "En 2025, también trabajé como asistente de investigación en el mismo departamento mediante una Beca de Colaboración del Ministerio, bajo la supervisión de Javier González de Prado Salas. A finales de 2026, realicé una breve estancia en el Instituto de Filosofía del CSIC, bajo la supervisión de Samuele Chilovi."
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Descarga mi CV
         url: uploads/resume.pdf
       headings:
         about: '¡Hola! :)'
-        education: 'Educación y becas'
         interests: '**Áreas de especialización** y **áreas de competencia**'
     design:
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
@@ -77,6 +75,11 @@ sections:
           - events
     design:
       view: card
+  - block: education-scholarships
+    content:
+      username: me
+      heading: 'Educación y becas'
+      summary: "En 2025, también trabajé como asistente de investigación en el mismo departamento mediante una Beca de Colaboración del Ministerio, bajo la supervisión de Javier González de Prado Salas. A finales de 2026, realicé una breve estancia en el Instituto de Filosofía del CSIC, bajo la supervisión de Samuele Chilovi."
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
