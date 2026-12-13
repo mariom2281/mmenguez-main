@@ -1,5 +1,5 @@
 ---
-title: Publications
+title: Todas las publicaciones
 cms_exclude: true
 
 # View.
